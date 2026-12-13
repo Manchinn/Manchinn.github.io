@@ -1152,5 +1152,77 @@
           "Verified end-to-end booking workflows and database state across ReactJS UI and NodeJS/ExpressJS endpoints.",
       },
     },
+    "it-consultant": {
+      title: "IT Consultant (Developer)",
+      summaryPrefix: "Computer Science graduate (KMUTNB) & IT Consultant (Developer)",
+      summaryBody:
+        "combining customer requirement analysis, user stories and process flows, RESTful API/JSON and SQL data integration, and full-stack web application delivery. Experienced in bridging business stakeholders and engineering teams, preparing test cases and supporting SIT/UAT, tracking defects, and supporting production go-live and issue resolution in Thai and English.",
+      availability:
+        "Available for full-time IT Consultant (Developer), Technical Consultant, and Implementation Engineer roles.",
+      skillLabels: {
+        frontend: "Consulting & Analysis",
+        backend: "Web, API & Integration",
+        database: "Databases & SQL Verification",
+        devops: "Testing & Go-Live",
+        aiTools: "AI & Automation Tooling",
+        tools: "Tools & Collaboration",
+      },
+      skills: {
+        frontend:
+          "Requirements Gathering, User Stories, Process Flows, Use Case / ER / Sequence / State Diagrams, Technical Documentation",
+        backend:
+          "TypeScript, JavaScript (ES6+), React.js, Next.js, Node.js, Express, Python, Go (Golang), RESTful APIs, JSON Integration",
+        database:
+          "SQL (MySQL, PostgreSQL, SQLite), Relational Schema Design, Query Optimization, Data Verification & Operational Dashboards",
+        devops:
+          "Test Cases, SIT/UAT Support, Defect Tracking, Docker, Nginx, SSL, Linux VPS, GitHub Actions CI/CD, Go-Live Support",
+        aiTools:
+          "Claude Code, Codex CLI, OpenAI-compatible APIs, Prompt & Automation Workflows, Systematic Debugging",
+        tools:
+          "Git, GitHub, Postman, MySQL Workbench, VS Code, Cursor, Thai (Native) & English (Working)",
+      },
+      copy: {
+        "freelance-1":
+          "Analyzed customer workflow pain points and delivered web applications and Python/Node.js automation scripts to eliminate repetitive manual operations.",
+        "freelance-2":
+          "Supported live production go-live and operations on Linux VPS with Docker, Nginx, SSL, and automated alerts, diagnosing incidents and resolving issues.",
+        "atiz-1":
+          "Gathered and translated booking and operational business requirements into responsive web application workflows with product and engineering stakeholders.",
+        "atiz-2":
+          "Verified frontend-to-backend integrations covering RESTful APIs, JSON payloads, OTP verification, and JWT session security across devices.",
+        "atiz-3":
+          "Collaborated closely with backend engineers to align API contracts, break down user stories into sprint tasks, and resolve integration issues.",
+        "atiz-4":
+          "Prepared feature test checks, supported UAT validation, and tracked root-cause defects to closure across agile release cycles.",
+        "experience-1":
+          "Collaborated with the engineering team on GetX, an enterprise business management platform, aligning operational workflows with system specifications.",
+        "experience-2":
+          "Developed and optimized SQL queries to extract, aggregate, and verify business data feeding real-time operational dashboards.",
+        "experience-3":
+          "Verified data and system integration between backend API JSON responses and frontend displays prior to release.",
+        "experience-4":
+          "Practiced structured defect follow-up, agile communication, and documentation handoff in a team environment.",
+        "jobpipeline-1":
+          "Analyzed multi-portal job tracking workflows (JobThai, JobsDB, LinkedIn) and built an automated Python/Node.js data integration pipeline.",
+        "jobpipeline-2":
+          "Designed SQLite schemas, data validation rules, fit-scoring logic, and Discord notifications to streamline daily operational review.",
+        "jobpipeline-3":
+          "Deployed and maintained scheduled Docker + cron services on Linux VPS with structured logging, alerts, and recovery handling.",
+        "cslogbook-1":
+          "Gathered requirements from KMUTNB students, advisors, and staff to replace manual tracking with a unified full-stack web application.",
+        "cslogbook-2":
+          "Designed role-based approval workflows, relational SQL schemas, and acceptance test scenarios across multiple user roles.",
+        "cslogbook-3":
+          "Supported production go-live on Linux VPS (Docker, Nginx, SSL, GitHub Actions CI/CD), handling user onboarding and issue resolution.",
+        "tradebot-1":
+          "Built a Python monitoring workflow with a live web interface to verify data streams, inspect execution logs, and flag system anomalies.",
+        "reservation-1":
+          "Analyzed facility booking rules and delivered a web-based sports court reservation application preventing slot conflicts.",
+        "reservation-2":
+          "Authored user stories, use cases, ER diagram, activity diagram, sequence diagram, and state diagram prior to implementation.",
+        "reservation-3":
+          "Verified end-to-end API/database integration and test cases across ReactJS UI and NodeJS/ExpressJS backend services.",
+      },
+    },
   };
 })();
