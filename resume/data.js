@@ -1224,5 +1224,78 @@
           "Verified end-to-end API/database integration and test cases across ReactJS UI and NodeJS/ExpressJS backend services.",
       },
     },
+    "it-support": {
+      title: "IT Support (Development Skills)",
+      summaryPrefix:
+        "Computer Science graduate (KMUTNB) & IT Support Specialist with Development Skills",
+      summaryBody:
+        "combining internal IT operations, Linux VPS/Docker troubleshooting, and hands-on web development using React.js, TypeScript, Node.js, and SQL. Experienced in supporting and improving internal tracking and business systems, using AI coding tools (Claude Code, Codex CLI, Gemini CLI) to speed up bug fixes and workflows, and collaborating closely with developer teams in Thai and English.",
+      availability:
+        "Available for full-time and contract IT Support (Development Skills) and Application Support roles, including on-site in Bang Sue, Bangkok.",
+      skillLabels: {
+        frontend: "IT Support & Operations",
+        backend: "Web & Internal Development",
+        database: "Databases & SQL",
+        devops: "Infrastructure & Cloud",
+        aiTools: "AI Coding & Productivity Tools",
+        tools: "Tools & Collaboration",
+      },
+      skills: {
+        frontend:
+          "Application & System Troubleshooting, Issue Intake & Logging, Root-Cause Isolation, Account/Auth Support (OTP/JWT/OAuth), Developer Escalation",
+        backend:
+          "React.js, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, Node.js, Express, Go (Golang), Python, RESTful APIs",
+        database:
+          "SQL (MySQL, PostgreSQL, SQLite), Relational Schema Design, Query Optimization, Data Verification & Operational Dashboards",
+        devops:
+          "Google Cloud Platform (GCP), Linux VPS, Docker, Docker Compose, Nginx Reverse Proxy, SSL/TLS, TCP/IP & DNS, GitHub Actions CI/CD",
+        aiTools:
+          "Claude Code, Codex CLI, Gemini CLI, Cursor, Prompt Workflows, OpenAI-compatible APIs (9Router), AI-Assisted Debugging & Code Review",
+        tools:
+          "Git, GitHub, Postman, MySQL Workbench, VS Code, Excel / Google Sheets, Thai (Native) & English (Working)",
+      },
+      copy: {
+        "freelance-1":
+          "Built and improved internal-style web tools and Python/Node.js automation scripts using AI coding tools (Claude Code, Codex CLI) to reduce manual operational work.",
+        "freelance-2":
+          "Operated and troubleshot live services on Linux VPS with Docker, Nginx, SSL, and automated Discord alerts to maintain reliable service availability.",
+        "atiz-1":
+          "Built, maintained, and resolved technical issues in responsive React, Next.js, and TypeScript web applications for booking and business operations.",
+        "atiz-2":
+          "Configured Google Cloud Platform (GCP) credentials and OAuth authentication, and diagnosed user and system issues across OTP and JWT session flows.",
+        "atiz-3":
+          "Collaborated closely with backend developers to validate RESTful API contracts, reproduce reported defects, and verify deployed fixes across agile sprints.",
+        "atiz-4":
+          "Documented troubleshooting steps, resolved cross-device UI and integration bugs, and tracked production issues through to closure.",
+        "experience-1":
+          "Collaborated with the development team on GetX, an enterprise business management platform, supporting sprint delivery and internal issue handling.",
+        "experience-2":
+          "Developed and optimized SQL queries to extract, verify, and aggregate operational business data powering real-time dashboards.",
+        "experience-3":
+          "Connected frontend interfaces with backend APIs and diagnosed data or connectivity issues between client and server layers.",
+        "experience-4":
+          "Practiced structured issue reporting, team communication, and technical handoff in an agile enterprise environment.",
+        "jobpipeline-1":
+          "Built and operated an automated multi-portal monitoring pipeline (JobThai, JobsDB, LinkedIn) using isolated browser profiles and Python/Node.js scripts.",
+        "jobpipeline-2":
+          "Configured SQLite storage, automated fit-scoring workflows, daily summary reports, and real-time Discord failure alerts.",
+        "jobpipeline-3":
+          "Maintained Docker + cron services on Linux VPS, troubleshooting session timeouts, network errors, and service restarts hands-on.",
+        "cslogbook-1":
+          "Built and supported an internal full-stack tracking system for KMUTNB students and academic staff covering user management, activity logging, and role-based workflows.",
+        "cslogbook-2":
+          "Designed relational SQL schemas and backend APIs for structured record tracking, audit logging, and operational reporting.",
+        "cslogbook-3":
+          "Deployed and operated production infrastructure on Linux VPS with Docker, Nginx, SSL, and GitHub Actions, acting as primary contact for bug reports and user onboarding.",
+        "tradebot-1":
+          "Built and monitored a Python trading system with a live web monitoring dashboard to observe execution logs and react to anomalies.",
+        "reservation-1":
+          "Built a full-stack facility scheduling and resource tracking web application using ReactJS, NodeJS, ExpressJS, and a relational database.",
+        "reservation-2":
+          "Documented use cases, ER, activity, sequence, and state diagrams to clarify operational rules and system workflows.",
+        "reservation-3":
+          "Verified end-to-end reservation logic, database state, and UI workflows across ReactJS frontend and NodeJS/ExpressJS APIs.",
+      },
+    },
   };
 })();
