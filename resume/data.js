@@ -70,7 +70,7 @@
       summaryBody:
         "with hands-on experience building and deploying responsive web applications, backend services, RESTful APIs, and automated data pipelines using React.js, Next.js, Node.js, Python, and relational databases (PostgreSQL, MySQL, SQLite). Experienced in SQL query optimization, API contract integration, authentication workflows (JWT/OTP), Docker containerization, and agile team delivery. Fast learner with strong computer science foundations, ready to contribute to scalable web applications and digital business software solutions.",
       availability:
-        "Available for full-stack, backend, contract, and software engineering roles.",
+        "Available for full-stack, backend, and software engineering roles.",
       skills: {
         frontend:
           "React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Responsive UI",
@@ -134,7 +134,7 @@
       summaryBody:
         "with hands-on experience combining full-stack web development with AI-assisted workflows and AI coding agents (Claude Code, Codex CLI, ChatGPT, Claude). Experienced in leveraging AI tools to accelerate feature implementation, analyze codebases, write unit tests, automate repetitive development tasks, and debug systematically while maintaining code quality and clean architecture.",
       availability:
-        "Available for junior developer, AI-assisted development, full-stack, part-time, freelance, and contract roles.",
+        "Available for junior software development, full-stack development, and AI-assisted development roles.",
       skills: {
         frontend:
           "React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Responsive UI",
@@ -558,7 +558,7 @@
       summaryBody:
         "with hands-on experience building responsive React.js and Next.js interfaces connected to real APIs and production workflows. Experienced in UI implementation, API integration, authentication screens, dashboard features, and practical delivery with BA/design requirements.",
       availability:
-        "Available for junior frontend, web UI, part-time, freelance, and contract roles.",
+        "Available for junior frontend and web UI development roles.",
       skills: {
         frontend:
           "React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Responsive UI, API-connected UI",
@@ -622,7 +622,7 @@
       summaryBody:
         "with hands-on experience building API-connected web applications, automated data pipelines, and relational database systems using Node.js, Express, Python, Go basics, and SQL (PostgreSQL, MySQL, SQLite). Experienced in REST API integration, authentication workflows, SQL query optimization, Docker deployment, and practical product delivery.",
       availability:
-        "Available for junior backend, API, database, part-time, freelance, and contract roles.",
+        "Available for junior backend and API development roles.",
       skills: {
         frontend:
           "React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS",
@@ -686,7 +686,7 @@
       summaryBody:
         "with hands-on experience building full-stack web applications, automated data pipelines, API-connected features, database-backed dashboards, and production deployments. Experienced in React.js, Next.js, Node.js, Express, Python, SQL, authentication workflows, and practical product delivery.",
       availability:
-        "Available for junior software engineer, full-stack, part-time, freelance, and contract roles.",
+        "Available for junior software engineering and full-stack development roles.",
       skills: {
         frontend:
           "React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Responsive UI",
@@ -750,7 +750,7 @@
       summaryBody:
         "with hands-on experience building full-stack web applications, automated data workflows, API-connected features, database-backed dashboards, and production deployments. Experienced in React.js, Next.js, Node.js, Express, Python, SQL, authentication workflows, and practical product delivery.",
       availability:
-        "Available for software development, junior software engineer, full-stack, part-time, freelance, and contract roles.",
+        "Available for junior software development and full-stack development roles.",
       skills: {
         frontend:
           "React.js, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Responsive UI",
@@ -814,7 +814,7 @@
       summaryBody:
         "with a full-stack development background and hands-on involvement in requirement analysis, manual testing, test scenario design, API checks with Postman, SQL data verification, and pre-deployment validation for real web applications. Interested in growing seriously in Software QA and Software Testing.",
       availability:
-        "Available for junior software tester, QA, manual testing, UAT support, part-time, freelance, and contract roles.",
+        "Available for junior software testing, QA, and UAT support roles.",
       skills: {
         frontend:
           "Manual UI testing, web workflow validation, responsive screen checks, React.js/Next.js awareness",
@@ -945,12 +945,12 @@
       },
     },
     "ai-engagement": {
-      title: "Development People & AI Engagement",
-      summaryPrefix: "Development and AI engagement practitioner",
+      title: "AI Automation & Internal Tools",
+      summaryPrefix: "Software developer focused on AI automation and internal tools",
       summaryBody:
-        "with hands-on experience using AI-assisted development tools and building practical AI automation workflows to support coding, repository analysis, process automation, and communication across product delivery. Experienced in web application workflows, practical implementation, documentation thinking, and clear progress communication.",
+        "with hands-on experience building web tools, automating repetitive tasks with Python and Node.js, and using AI-assisted development tools for codebase analysis and implementation. Experienced in documenting workflows and communicating progress to teammates.",
       availability:
-        "Available for development support, AI engagement, internal tools, part-time, freelance, and contract roles.",
+        "Available for AI automation, internal tools development, and development support roles.",
       skills: {
         frontend:
           "React.js, Next.js, TypeScript, JavaScript, HTML, CSS, UI workflow awareness",
@@ -1009,12 +1009,12 @@
       },
     },
     "service-desk": {
-      title: "Event Service Desk / IT Support",
+      title: "Service Desk / IT Support",
       summaryPrefix: "Computer Science graduate with hands-on IT operations experience",
       summaryBody:
         "supporting live web applications end to end: taking in issue reports, reproducing and diagnosing problems, logging them, coordinating with the owner of the fix, and reporting status clearly. Comfortable with network and connectivity fundamentals, SQL for data checks, and Excel-based daily reporting. Used to deadlines, staying calm on urgent issues, and communicating in Thai and English.",
       availability:
-        "Available for event service desk, IT support, and operations support roles, including short-term contracts and consecutive on-site event days.",
+        "Available for service desk, IT support, and IT operations support roles.",
       skillLabels: {
         frontend: "Service Desk",
         backend: "IT Support",
@@ -1031,7 +1031,7 @@
         database:
           "TCP/IP, DNS, DHCP, HTTP/HTTPS, ports and firewall checks, SSL/TLS certificates, Nginx reverse proxy, Linux VPS operations, internet and Wi-Fi troubleshooting",
         devops:
-          "Daily and post-event reports, Excel and Google Sheets (filters, pivot, charts), incident logs and statistics, SQL for data verification, SOP documentation",
+          "Daily and incident reports, Excel and Google Sheets (filters, pivot, charts), incident logs and statistics, SQL for data verification, SOP documentation",
         aiTools:
           "Cross-team coordination, requirement clarification with stakeholders, task handoff, clear written updates in Thai and English, working with non-technical users",
         tools:
@@ -1086,7 +1086,7 @@
       summaryBody:
         "with hands-on experience in enterprise business management platforms, API contract validation, SQL data verification, and full-stack web delivery. Skilled at gathering stakeholder requirements, mapping operational workflows, decomposing features into developer-ready tasks, executing System/UAT testing, logging reproducible bug reports, preparing master data, and supporting end users in Thai and English.",
       availability:
-        "Available for full-time Business Analyst & Application Support roles.",
+        "Available for business analyst and application support roles.",
       skillLabels: {
         frontend: "BA & Documentation",
         backend: "Testing & App Support",
@@ -1158,7 +1158,7 @@
       summaryBody:
         "combining customer requirement analysis, user stories and process flows, RESTful API/JSON and SQL data integration, and full-stack web application delivery. Experienced in bridging business stakeholders and engineering teams, preparing test cases and supporting SIT/UAT, tracking defects, and supporting production go-live and issue resolution in Thai and English.",
       availability:
-        "Available for full-time IT Consultant (Developer), Technical Consultant, and Implementation Engineer roles.",
+        "Available for IT consulting, technical consulting, and software implementation roles.",
       skillLabels: {
         frontend: "Consulting & Analysis",
         backend: "Web, API & Integration",
@@ -1225,13 +1225,13 @@
       },
     },
     "it-support": {
-      title: "IT Support (Development Skills)",
+      title: "IT Support / Application Support",
       summaryPrefix:
-        "Computer Science graduate (KMUTNB) & IT Support Specialist with Development Skills",
+        "Computer Science graduate (KMUTNB) with experience in IT and application support",
       summaryBody:
-        "combining internal IT operations, Linux VPS/Docker troubleshooting, and hands-on web development using React.js, TypeScript, Node.js, and SQL. Experienced in supporting and improving internal tracking and business systems, using AI coding tools (Claude Code, Codex CLI, Gemini CLI) to speed up bug fixes and workflows, and collaborating closely with developer teams in Thai and English.",
+        "including Linux and Docker troubleshooting and hands-on web development using React.js, TypeScript, Node.js, and SQL. Experienced in supporting and improving internal tracking and business systems, using AI coding tools (Claude Code, Codex CLI, Gemini CLI) to speed up bug fixes and workflows, and collaborating closely with developer teams in Thai and English.",
       availability:
-        "Available for full-time and contract IT Support (Development Skills) and Application Support roles, including on-site in Bang Sue, Bangkok.",
+        "Available for IT support, application support, and technical support roles.",
       skillLabels: {
         frontend: "IT Support & Operations",
         backend: "Web & Internal Development",
