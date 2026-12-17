@@ -170,11 +170,14 @@ function renderRoleHtml(templateHtml, roleKey, role, defaultSkillLabels) {
     `data-initial-role="${roleKey}" data-pdf-base="../pdf/"`
   );
 
-  // Selected option in role-select
-  html = html.replace(/<option value="([^"]+)" selected>/g, '<option value="$1">');
-  html = html.replace(
-    new RegExp(`<option value="${roleKey}">`),
-    `<option value="${roleKey}" selected>`
+  // Apply the selected role without changing the template picker.
+  html = html.replace(/<select id="role-select"[\s\S]*?<\/select>/, (roleSelect) =>
+    roleSelect
+      .replace(/<option value="([^"]+)" selected>/g, '<option value="$1">')
+      .replace(
+        new RegExp(`<option value="${roleKey}">`),
+        `<option value="${roleKey}" selected>`
+      )
   );
 
   // Pre-rendered content

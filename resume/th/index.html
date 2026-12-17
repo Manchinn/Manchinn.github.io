@@ -64,15 +64,15 @@
           <select id="th-template-select" aria-label="เลือกรูปแบบเรซูเม่">
             <option value="standard">มาตรฐาน (จัดกลาง, ไม่มีรูป)</option>
             <option value="harvard">Harvard (ชิดซ้าย, มีรูป)</option>
-            <option value="harvard-no-photo">Harvard (ชิดซ้าย, ไม่มีรูป)</option>
+            <option value="harvard-no-photo" selected>Harvard (ชิดซ้าย, ไม่มีรูป)</option>
           </select>
         </label>
-        <a class="toolbar__download" href="../pdf/th.pdf" download="Chinnakrit-Sripan-TH.pdf">ดาวน์โหลด PDF</a>
+        <a id="th-download-pdf" class="toolbar__download" href="../pdf/th.pdf" download="Chinnakrit-Sripan-TH.pdf">ดาวน์โหลด PDF</a>
         <button type="button" id="th-print-resume">พิมพ์ / บันทึก PDF</button>
       </div>
     </nav>
 
-    <main class="resume" aria-label="เรซูเม่ภาษาไทย">
+    <main class="resume resume--harvard resume--no-photo" aria-label="เรซูเม่ภาษาไทย">
       <header class="resume__header">
         <img
           class="resume__photo"
@@ -274,6 +274,7 @@
         var titleEl = document.getElementById("th-title");
         var summaryEl = document.getElementById("th-summary-text");
         var printBtn = document.getElementById("th-print-resume");
+        var downloadLink = document.getElementById("th-download-pdf");
 
         function applyRole(key) {
           var role = thRoles[key] || thRoles.fullstack;
@@ -287,12 +288,15 @@
           resumeEl.classList.toggle("resume--no-photo", tpl === "harvard-no-photo");
         }
 
-        roleSelect.addEventListener("change", function () {
+        function updateResume() {
           applyRole(roleSelect.value);
-        });
-        templateSelect.addEventListener("change", function () {
           applyTemplate(templateSelect.value);
-        });
+          downloadLink.hidden = roleSelect.value !== "fullstack" || templateSelect.value !== "harvard-no-photo";
+        }
+
+        roleSelect.addEventListener("change", updateResume);
+        templateSelect.addEventListener("change", updateResume);
+        updateResume();
         printBtn.addEventListener("click", function () {
           window.print();
         });

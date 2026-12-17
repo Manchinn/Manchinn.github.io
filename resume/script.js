@@ -3,7 +3,7 @@
   var bodyInitialRole = document.body && document.body.getAttribute("data-initial-role");
   var pdfBase = (document.body && document.body.getAttribute("data-pdf-base")) || "pdf/";
   var defaultRole = (bodyInitialRole && roles[bodyInitialRole]) ? bodyInitialRole : "fullstack";
-  var defaultTemplate = "standard";
+  var defaultTemplate = "harvard-no-photo";
   var roleSelect = document.getElementById("role-select");
   var templateSelect = document.getElementById("template-select");
   var resumeElement = document.querySelector(".resume");
@@ -137,11 +137,12 @@
 
   function setTemplate(templateKey, shouldPersist) {
     var selectedTemplate =
-      templateKey === "harvard" || templateKey === "harvard-no-photo"
+      templateKey === "standard" || templateKey === "harvard" || templateKey === "harvard-no-photo"
         ? templateKey
-        : "standard";
+        : defaultTemplate;
 
     if (templateSelect) templateSelect.value = selectedTemplate;
+    if (downloadPdfLink) downloadPdfLink.hidden = selectedTemplate !== defaultTemplate;
 
     if (resumeElement) {
       if (selectedTemplate === "harvard" || selectedTemplate === "harvard-no-photo") {
