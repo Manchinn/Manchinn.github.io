@@ -336,6 +336,151 @@
           "Implemented backend scheduling endpoints and React UI triggers using Node.js and Express.",
       },
     },
+    "ai-agent-automation": {
+      title: "AI Agent & Automation Specialist",
+      summaryPrefix:
+        "Junior AI agent & automation specialist (Computer Science graduate from KMUTNB)",
+      summaryBody:
+        "with hands-on experience designing and operating AI-powered workflow automations, LLM integration pipelines, browser and API automation, webhook-driven notifications, and internal web tools. Proficient in Python, Node.js, TypeScript, JavaScript, HTML, CSS, REST APIs, JSON, SQL, n8n/Make workflow patterns, and Docker on Linux VPS to reduce manual steps reliably.",
+      availability:
+        "Available for AI agent, workflow automation, automation specialist, and internal tools roles.",
+      skillLabels: {
+        frontend: "AI Agents & Workflows",
+        backend: "Web, APIs & Automation",
+        database: "LLM Integration & Data",
+        devops: "Deployment & Monitoring",
+        aiTools: "Web & Data Layer",
+        tools: "Tools & Platforms",
+      },
+      skills: {
+        frontend:
+          "AI Agentic Workflows, Workflow Automation, Prompt Engineering, Prompt Chaining, Webhooks, Event-Driven Pipelines, Scheduled Watchers, n8n / Make Workflow Patterns",
+        backend:
+          "Python, Node.js, TypeScript, JavaScript, HTML, CSS, Playwright, Chrome DevTools Protocol (CDP), REST APIs, JSON, JWT Authentication",
+        database:
+          "LLM API Integration (OpenAI/Anthropic), Structured JSON Outputs, Prompt Evaluation, Automated Scoring & Summarization, Tool Integration (CLI, MCP), SQLite, MySQL, PostgreSQL",
+        devops:
+          "Docker, Docker Compose, Linux VPS, Systemd Daemons, Cron, Nginx, SSL, GitHub Actions CI/CD, Discord/LINE/Webhook Alerting, Log Monitoring",
+        aiTools:
+          "React.js, Next.js, Express, Tailwind CSS, Internal Tools, Operational Dashboards, Reporting Workflows",
+        tools: "Git, GitHub, Postman, VS Code, Cursor, Linux CLI, Bash Scripting",
+      },
+      copy: {
+        "freelance-1":
+          "Designed and operated autonomous Python/Node.js and webhook-based AI agent workflows that automate data collection, LLM classification, structured JSON outputs, and alerting to remove repetitive manual tasks.",
+        "freelance-2":
+          "Built resilient Dockerized cron/daemon watchers on Linux VPS with structured logging, retry logic, and Discord/webhook alerts for reliable 24/7 operation.",
+        "atiz-1":
+          "Developed operational booking and business workflow modules, translating manual back-office steps into structured web flows.",
+        "atiz-2":
+          "Built reusable HTML/CSS/JavaScript frontend components and automated multi-step authentication and state transitions across RESTful APIs, including OTP verification and JWT session management.",
+        "atiz-3":
+          "Partnered with backend developers to standardize REST API contracts, JSON payloads, webhook error handling, and end-to-end integration checks.",
+        "atiz-4":
+          "Troubleshot production workflow bottlenecks, tested and validated integrations, optimized SQL queries, and stabilized release pipelines across the SDLC.",
+        "experience-1":
+          "Collaborated on GetX, an enterprise business management platform, automating data retrieval for operational dashboards.",
+        "experience-2":
+          "Developed and optimized SQL aggregation queries to feed live management dashboards.",
+        "experience-3":
+          "Connected frontend interfaces with backend API endpoints to replace manual spreadsheet lookups with live API-driven views.",
+        "experience-4":
+          "Delivered tasks under structured agile sprints with clear technical handoffs and reproducible documentation.",
+        "jobpipeline-1":
+          "Built a production multi-portal automation pipeline collecting JobThai, JobsDB, and LinkedIn listings via Playwright/CDP with isolated browser profiles and persistent sessions for automated daily ingestion.",
+        "jobpipeline-2":
+          "Orchestrated SQLite deduplication, LLM fit-scoring with structured JSON prompts, ranked shortlist generation, and Discord webhook notifications to replace manual job screening.",
+        "jobpipeline-3":
+          "Containerized the recurring watcher with Docker and cron on a Linux VPS with failure alerts, rate-limit handling, log monitoring, and unattended daily execution.",
+        "cslogbook-1":
+          "Digitized manual internship and special project tracking for KMUTNB Computer Science students and staff into an automated web system.",
+        "cslogbook-2":
+          "Implemented role-based approval workflows, automated activity logging, analytics reporting, and relational SQL persistence.",
+        "cslogbook-3":
+          "Automated build, containerization, and deployment with GitHub Actions CI/CD, Docker, Nginx, and SSL on a Linux VPS.",
+        "tradebot-1":
+          "Built and supervised a Python automated trading watcher for XAU/USD with systemd auto-restart, webhook notifications, and a web monitoring dashboard.",
+        "reservation-1":
+          "Automated sports court booking and slot conflict checks through a web reservation workflow.",
+        "reservation-2":
+          "Mapped end-to-end operational flows using use case, activity, sequence, and state diagrams before implementation.",
+        "reservation-3":
+          "Implemented backend scheduling endpoints and React UI triggers using Node.js and Express.",
+      },
+    },
+    "ai-native-engineer": {
+      title: "Junior AI-Native Engineer (DevOps / Infrastructure / Full-Stack)",
+      summaryPrefix:
+        "Junior AI-native engineer (Computer Science graduate from KMUTNB)",
+      summaryBody:
+        "with hands-on experience using AI coding agents (Claude Code, Codex CLI, Cursor) to build, debug, and ship full-stack web applications, REST APIs, and automated pipelines. Proficient in TypeScript, React.js, Next.js, Node.js, Express, Python, SQL, Linux, Git, Docker, and GitHub Actions CI/CD, with practical experience deploying and operating containerized services on Linux VPS.",
+      availability:
+        "Available for junior AI-native engineer, DevOps, infrastructure, and full-stack development roles.",
+      skillLabels: {
+        frontend: "AI-Native Development",
+        backend: "Full-Stack Development",
+        database: "Database & SQL",
+        devops: "Linux & DevOps",
+        aiTools: "LLM & Automation",
+        tools: "Tools & Practices",
+      },
+      skills: {
+        frontend:
+          "Claude Code, Codex CLI, Cursor, Prompt Engineering, Agentic Workflows, AI-Assisted Code Review, Systematic Debugging",
+        backend:
+          "TypeScript, JavaScript, React.js, Next.js, HTML, CSS, Tailwind CSS, Node.js, Express, Python, REST APIs, JWT/OTP Authentication",
+        database:
+          "MySQL, PostgreSQL (basics), SQLite, Relational Schema Design, ER Diagram, SQL Query Optimization",
+        devops:
+          "Linux VPS, Docker, Docker Compose, Nginx, SSL, GitHub Actions CI/CD, Bash Scripting, Cron & Systemd Daemons, Log Monitoring",
+        aiTools:
+          "OpenAI/Anthropic APIs, Structured Outputs (JSON Schema), Prompt Chaining, LLM Fit-Scoring Pipelines, Tool Integration (CLI, MCP), Webhooks, n8n / Make Workflow Patterns, Playwright/CDP",
+        tools:
+          "Git, GitHub, Postman, VS Code, Agile/Scrum, Vitest + Testing Library (basics), Technical Documentation",
+      },
+      copy: {
+        "freelance-1":
+          "Built and shipped full-stack web applications and automated Python/Node.js data pipelines for independent and contract projects, using AI coding agents to accelerate implementation, testing, and debugging.",
+        "freelance-2":
+          "Operated containerized production services on Linux VPS with Docker Compose, Nginx, SSL, and GitHub Actions CI/CD, handling deployments, logs, and troubleshooting.",
+        "atiz-1":
+          "Developed and maintained responsive web applications and operational management workflows for booking and business systems in an agile team.",
+        "atiz-2":
+          "Built reusable UI components and integrated frontend with RESTful APIs, including OTP verification and JWT-based session handling.",
+        "atiz-3":
+          "Collaborated with backend developers to define REST API requirements, validate integrations, and resolve technical issues across the stack.",
+        "atiz-4":
+          "Used AI coding tools to analyze codebases, debug production issues, and validate changes, reviewing the generated code before delivery.",
+        "experience-1":
+          "Collaborated with the engineering team on GetX, an enterprise business management platform, following agile workflows.",
+        "experience-2":
+          "Developed and optimized SQL queries to extract and aggregate business data for real-time dashboard displays.",
+        "experience-3":
+          "Connected frontend interfaces with backend services and supported API-driven data displays.",
+        "experience-4":
+          "Practiced professional development workflow, code collaboration, and task delivery in a team environment.",
+        "jobpipeline-1":
+          "Engineered a multi-portal job aggregation pipeline (JobThai, JobsDB, LinkedIn) with isolated browser profiles to collect and deduplicate listings automatically.",
+        "jobpipeline-2":
+          "Designed a SQLite persistence layer paired with LLM fit-scoring, structured JSON outputs, ranking, shortlist generation, and Discord webhook alerts.",
+        "jobpipeline-3":
+          "Deployed the scheduled watcher with Docker and cron on a Linux VPS with session isolation, logging, and automated failure recovery.",
+        "cslogbook-1":
+          "Built a full-stack web application for KMUTNB Computer Science students and staff supporting internship tracking, special project tracking, user management, and activity logging.",
+        "cslogbook-2":
+          "Developed frontend and backend services for authentication, progress tracking, analytics, reporting, relational database design, REST APIs, and role-based workflows.",
+        "cslogbook-3":
+          "Containerized and deployed production infrastructure with Docker, Nginx, SSL, Linux VPS, and GitHub Actions CI/CD.",
+        "tradebot-1":
+          "Developed a Python-based trading bot concept for XAU/USD with a web monitoring interface.",
+        "reservation-1":
+          "Developed a website for sports court reservations, allowing users to schedule bookings.",
+        "reservation-2":
+          "Modeled requirements with use cases, ER diagram, activity diagram, sequence diagram, and state diagram before implementation.",
+        "reservation-3":
+          "Built core reservation workflow features using ReactJS, NodeJS, and ExpressJS.",
+      },
+    },
     "ai-solution-consultant": {
       title: "AI Solution Consultant",
       summaryPrefix: "Junior AI solution consultant (Computer Science graduate from KMUTNB)",
